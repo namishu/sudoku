@@ -3,9 +3,11 @@
 <p align="center">打印几道数独，留一段安静思考的时间。</p>
 
 <p align="center">
+  <a href="https://namishu.com"><img src="https://img.shields.io/badge/Namishu-Printables-000000?style=flat" alt="Namishu 可打印材料"></a>
+  <a href="https://github.com/namishu/sudoku/releases/latest"><img src="https://img.shields.io/github/v/release/namishu/sudoku?label=Version&amp;color=E05D44&amp;style=flat" alt="最新正式版本"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python 3.10+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22A06B?style=flat" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/PDF-A4_portrait-E05D44?style=flat" alt="PDF：A4 纵向">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22A06B?style=flat" alt="License: MIT"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>

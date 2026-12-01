@@ -3,9 +3,11 @@
 <p align="center">Printable Sudoku puzzles, ready for a quiet moment.</p>
 
 <p align="center">
+  <a href="https://namishu.com"><img src="https://img.shields.io/badge/Namishu-Printables-000000?style=flat" alt="Namishu Printables"></a>
+  <a href="https://github.com/namishu/sudoku/releases/latest"><img src="https://img.shields.io/github/v/release/namishu/sudoku?label=Version&amp;color=E05D44&amp;style=flat" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python 3.10+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22A06B?style=flat" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/PDF-A4_portrait-E05D44?style=flat" alt="PDF: A4 portrait">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22A06B?style=flat" alt="License: MIT"></a>
 </p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
